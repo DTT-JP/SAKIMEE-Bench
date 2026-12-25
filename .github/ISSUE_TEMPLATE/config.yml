@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 使い方・再現手順
+    url: https://github.com/DTT-JP/sakimee#再現手順概要
+    about: 再現手順やファイル構成は README / SOURCES.md を確認してください。

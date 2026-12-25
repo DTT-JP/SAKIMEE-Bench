@@ -1,0 +1,45 @@
+name: 問題・読み誤り報告
+description: 出題内容の問題（読み誤り・出題の不備・リークの疑いなど）を報告する
+title: "[問題報告] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        報告ありがとうございます。分かる範囲で埋めてください。
+  - type: input
+    id: item_id
+    attributes:
+      label: 対象の ID
+      description: "問題のある項目の id（例: SAKIMEE-173）"
+      placeholder: "SAKIMEE-000"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      description: 報告の内容に一番近いものを選んでください
+      options:
+        - 読み誤り（target_yomi が違う）
+        - 出題の不備（表層・分割・文脈など）
+        - リークの疑い（既存コーパスとの重複）
+        - その他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 内容
+      description: 現在の値と、正しいと思う値・直し方を具体的に書いてください
+      placeholder: |
+        例: SAKIMEE-173「同慶帝」の target_yomi が「どうけいみかど」になっているが、正しくは「どうけいてい」。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 根拠・参考リンク（任意）
+      description: 辞書・出典ページ・確認方法などがあれば
+    validations:
+      required: false

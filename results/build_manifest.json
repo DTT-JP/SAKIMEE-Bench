@@ -1,0 +1,57 @@
+{
+  "name": "SAKIMEE",
+  "version": "v0.1",
+  "seed": 20261225,
+  "ngram": 8,
+  "total": 200,
+  "counts": {
+    "A": 80,
+    "B": 80,
+    "C": 40,
+    "A_prefix2": 30,
+    "A_prefix3": 30,
+    "A_half": 20,
+    "B_clause": 40,
+    "B_phrase": 40
+  },
+  "inputs": {
+    "JMdict_e.gz": {
+      "path": "/workspace/sweet-build/sakimee-bench/raw/JMdict_e.gz",
+      "sha256": "65f686bf82c1345c2f39a13100a861e44f4a843648437e6035bc2b6b73134ce4"
+    },
+    "jwtd_v2.0/test.jsonl": {
+      "path": "/workspace/sweet-build/sakimee-bench/raw/jwtd_v2.0/test.jsonl",
+      "sha256": "8b1f2219ded3a9f25329ebf3847afa4c7974203e654252337d607d67d7ea36c7"
+    },
+    "jwtd_v2.0/gold.jsonl": {
+      "path": "/workspace/sweet-build/sakimee-bench/raw/jwtd_v2.0/gold.jsonl",
+      "sha256": "1a84e103788d42f5c75bc346f4523532e39209c0bbb92c4ee4ea176777ec0408"
+    }
+  },
+  "exclusion_corpus_files": [
+    "/workspace/sweet-build/bench/evaluation_items.json",
+    "/workspace/sweet-build/zenzlite-v3-daifuku/corpus/ajimee_samples.jsonl",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/aozora/botchan.html",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/aozora/ginga.html",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/aozora/wagahai.html",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/botchan.html",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/calib.jsonl",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/calib2.jsonl",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/calib3.jsonl",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/dev.jsonl",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/nonajimee_eval_items.json",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/wiki/wiki_intros.json",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/wiki_eval2_items.json",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/wiki_eval_items.json",
+    "/workspace/sweet-build/zenzlite-v3-opt/corpus/wtest.json",
+    "/workspace/sweet-build/zenzlite-v3-szxs/corpus/calib3.jsonl",
+    "/workspace/sweet-build/zenzlite-v3-szxs/corpus/dev.jsonl",
+    "/workspace/sweet-build/zenzlite-v3-szxs/corpus/nonajimee_eval_items.json",
+    "/workspace/sweet-build/zenzlite-v3-szxs/corpus/wiki_eval2_items.json"
+  ],
+  "exclusion_ngram_count": 436571,
+  "output": {
+    "path": "/workspace/sweet-build/sakimee-bench/sakimee_200.jsonl",
+    "sha256": "fc5d74d740f35c347e92066338097463a1de2b52da6e70a4dcb1dce6b8564219"
+  }
+}

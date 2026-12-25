@@ -1,0 +1,1 @@
+{"by_category_ms":{"A":3.0500429999999996,"B":7.938453999999998,"C":3.052462},"cold_start":true,"dict":"sw02_d7000_k1024r","dict_path":"/workspace/sweet-build/v3-assets/sw02_d7000_k1024r.dict","load_ms":1.432951,"mean_primary_ms":0.07020479500000003,"min_tail_chars":2,"n":200,"n_candidates":12,"rss_hwm_kb":20308,"total_primary_ms":14.040959000000004}

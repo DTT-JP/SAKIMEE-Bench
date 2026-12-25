@@ -1,0 +1,56 @@
+name: ベンチマーク結果の共有
+description: 他の IME・辞書・モデルで SAKIMEE を計測した結果を共有する
+title: "[結果共有] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        計測結果を共有してください。再現できる範囲で条件も書いてもらえると助かります。
+  - type: input
+    id: system
+    attributes:
+      label: システム / バージョン
+      description: 計測に使った IME・エンジン・辞書の名前とバージョン
+      placeholder: "例: SweetIME Lite v3.0.2 + sw02_d7000_k1024r.dict"
+    validations:
+      required: true
+  - type: input
+    id: n_candidates
+    attributes:
+      label: 候補数 n
+      description: 上位何件の候補で評価したか
+      placeholder: "例: 12"
+    validations:
+      required: false
+  - type: dropdown
+    id: condition
+    attributes:
+      label: 条件
+      description: 学習履歴・ユーザー辞書などの有無
+      options:
+        - コールドスタート（学習履歴なし）
+        - 学習あり
+        - その他
+    validations:
+      required: false
+  - type: textarea
+    id: results
+    attributes:
+      label: 結果
+      description: Hit@1 / Hit@5 / Hit@10 / MRR@10 / KSR@5 など（分かる範囲で）
+      placeholder: |
+        Hit@1: 7.5%
+        Hit@5: 21.0%
+        Hit@10: 29.0%
+        MRR@10: 0.1355
+        KSR@5: 5.97%
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 補足（任意）
+      description: 計測環境・レイテンシ・再現手順・リンクなど
+    validations:
+      required: false

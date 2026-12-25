@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "n": 200,
+  "categories": {
+    "A": 80,
+    "B": 80,
+    "C": 40
+  },
+  "subtypes": {
+    "A-prefix2": 30,
+    "A-prefix3": 30,
+    "A-half": 20,
+    "B-clause": 40,
+    "B-phrase": 40,
+    "C-context": 40
+  },
+  "sha256": "fc5d74d740f35c347e92066338097463a1de2b52da6e70a4dcb1dce6b8564219",
+  "exclusion_source_files": 19,
+  "exclusion_ngrams": 436571,
+  "leak_items": 0,
+  "ajimee_ngram_overlaps": 0,
+  "internal_8gram_shared_between_items": 0,
+  "errors": []
+}

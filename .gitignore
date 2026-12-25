@@ -1,0 +1,18 @@
+# Raw source corpora (re-download via SOURCES.md §5; about 600 MB)
+raw/
+
+# Local Python dependencies (SudachiPy + SudachiDict-core; about 198 MB)
+pylibs/
+
+# Rust build artifacts
+**/target/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Local scratch / logs
+tmp/
+*.err
+.DS_Store
